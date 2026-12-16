@@ -4,7 +4,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score
 
 FEATURES = ["air_temp_k","process_temp_k","rotational_speed_rpm","torque_nm","tool_wear_min"]
-BEST_PARAMS = dict(n_estimators=50, max_depth=2, random_state=42)
+BEST_PARAMS = dict(n_estimators=50, max_depth=10, random_state=42)
 
 def load_data():
     df = pd.read_csv("data/ai4i2020.csv").rename(columns={
